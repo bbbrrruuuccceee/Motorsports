@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<!--
+  Copyright 2026 ASDFGhost
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basically I don't have an English name - Shicallybaybayhong</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 40px;
+            max-width: 900px;
+            width: 100%;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 32px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        .name-display {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .languages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .language-card {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 20px;
+            border-left: 4px solid #667eea;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .language-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.2);
+        }
+
+        .language-flag {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .language-name {
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+            font-size: 16px;
+        }
+
+        .language-text {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .pronunciation {
+            background: #e7f3ff;
+            color: #0066cc;
+            padding: 8px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-style: italic;
+            margin-bottom: 10px;
+            display: none;
+        }
+
+        .pronunciation.show {
+            display: block;
+        }
+
+        .audio-button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 12px;
+            transition: background 0.3s;
+        }
+
+        .audio-button:hover {
+            background: #764ba2;
+        }
+
+        .audio-button:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+
+        .important-section {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+
+        .important-section h3 {
+            color: #856404;
+            margin-bottom: 10px;
+        }
+
+        .important-section .language-card {
+            background: white;
+            border-left-color: #ffc107;
+            margin-bottom: 15px;
+        }
+
+        .important-section .language-card:last-child {
+            margin-bottom: 0;
+        }
+
+        .other-languages {
+            margin-top: 30px;
+        }
+
+        .section-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+
+        audio {
+            width: 100%;
+            height: 30px;
+            margin-top: 10px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #666;
+            font-size: 12px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .languages-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎤 My Name Introduction</h1>
+            <p class="subtitle">Learn how to say my name in different languages</p>
+            <div class="name-display">
+                Basically I don't have an English name, Shicallybay Shicallybay Shicallybaybayhong
+            </div>
+        </div>
+
+        <!-- Important Languages Section -->
+        <div class="important-section">
+            <h3>⭐ Most Important Languages (with pronunciation)</h3>
+
+            <div class="language-card">
+                <div class="language-flag">🇬🇧</div>
+                <div class="language-name">English</div>
+                <div class="pronunciation show">Pronunciation: /ˈbeɪsɪkli/ /aɪ/ /doʊnt/ /hæv/ /ən/ /ˈɪŋɡlɪʃ/ /neɪm/
+                    /ʃɪˈkɑːlibeɪ/ /ʃɪˈkɑːlibeɪ/ /ʃɪˈkɑːlibeɪbebɪhɔːŋ/</div>
+                <div class="language-text">Basically I don't have an English name, Shicallybay Shicallybay
+                    Shicallybaybayhong</div>
+                <button class="audio-button" onclick="speakEnglish()">🔊 Listen</button>
+                <audio id="englishAudio"></audio>
+            </div>
+
+            <div class="language-card">
+                <div class="language-flag">🇰🇷</div>
+                <div class="language-name">Korean (한국어)</div>
+                <div class="pronunciation show">발음: 기본적으로 나는 영문 이름이 없어요. 시칼리베이, 시칼리베이, 시칼리베이베이홍</div>
+                <div class="language-text">기본적으로 나는 영문 이름이 없어요, 시칼리베이 시칼리베이 시칼리베이베이홍</div>
+                <button class="audio-button" onclick="speakKorean()">🔊 Listen</button>
+                <audio id="koreanAudio"></audio>
+            </div>
+        </div>
+
+        <!-- Other Languages Section -->
+        <div class="other-languages">
+            <h3 class="section-title">📚 Other Languages</h3>
+            <div class="languages-grid">
+                <div class="language-card">
+                    <div class="language-flag">🇨🇳</div>
+                    <div class="language-name">Chinese (Simplified)</div>
+                    <div class="language-text">基本上我没有英文名，洗克利贝、洗克利贝、洗克利·贝贝烘</div>
+                </div>
+
+                <div class="language-card">
+                    <div class="language-flag">🇹🇼</div>
+                    <div class="language-name">Chinese (Traditional)</div>
+                    <div class="language-text">基本上我沒有英文名，洗克利貝、洗克利貝、洗克利·貝貝烘</div>
+                </div>
+
+                <div class="language-card">
+                    <div class="language-flag">🇯🇵</div>
+                    <div class="language-name">Japanese (日本語)</div>
+                    <div class="language-text">基本的に英文名がありません、Shicallybay Shicallybay Shicallybaybayhong</div>
+                </div>
+
+                <div class="language-card">
+                    <div class="language-flag">🇪🇸</div>
+                    <div class="language-name">Spanish (Español)</div>
+                    <div class="language-text">Básicamente no tengo un nombre en inglés, Shicallybay Shicallybay
+                        Shicallybaybayhong</div>
+                </div>
+
+                <div class="language-card">
+                    <div class="language-flag">🇫🇷</div>
+                    <div class="language-name">French (Français)</div>
+                    <div class="language-text">Fondamentalement, je n'ai pas de nom en anglais, Shicallybay Shicallybay
+                        Shicallybaybayhong</div>
+                </div>
+
+                <div class="language-card">
+                    <div class="language-flag">🇩🇪</div>
+                    <div class="language-name">German (Deutsch)</div>
+                    <div class="language-text">Grundsätzlich habe ich keinen englischen Namen, Shicallybay Shicallybay
+                        Shicallybaybayhong</div>
+                </div>
+
+                <div class="language-card">
+                    <div class="language-flag">🇷🇺</div>
+                    <div class="language-name">Russian (Русский)</div>
+                    <div class="language-text">По сути у меня нет английского имени, Shicallybay Shicallybay
+                        Shicallybaybayhong</div>
+                </div>
+
+                <div class="language-card">
+                    <div class="language-flag">🇸🇦</div>
+                    <div class="language-name">Arabic (العربية)</div>
+                    <div class="language-text">في الأساس، ليس لدي اسم باللغة الإنجليزية، Shicallybay Shicallybay
+                        Shicallybaybayhong</div>
+                </div>
+
+                <div class="language-card">
+                    <div class="language-flag">🇹🇭</div>
+                    <div class="language-name">Thai (ไทย)</div>
+                    <div class="language-text">โดยพื้นฐานแล้วฉันไม่มีชื่ออังกฤษ Shicallybay Shicallybay
+                        Shicallybaybayhong</div>
+                </div>
+
+                <div class="language-card">
+                    <div class="language-flag">🇵🇹</div>
+                    <div class="language-name">Portuguese (Português)</div>
+                    <div class="language-text">Basicamente, não tenho um nome em inglês, Shicallybay Shicallybay
+                        Shicallybaybayhong</div>
+                </div>
+
+                <div class="language-card">
+                    <div class="language-flag">🇮🇹</div>
+                    <div class="language-name">Italian (Italiano)</div>
+                    <div class="language-text">Fondamentalmente non ho un nome in inglese, Shicallybay Shicallybay
+                        Shicallybaybayhong</div>
+                </div>
+
+                <div class="language-card">
+                    <div class="language-flag">🇵🇱</div>
+                    <div class="language-name">Polish (Polski)</div>
+                    <div class="language-text">Zasadniczo nie mam angielskiego imienia, Shicallybay Shicallybay
+                        Shicallybaybayhong</div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 Shicallybaybayhong | Made with ❤️ using GitHub Pages</p>
+        </footer>
+    </div>
+
+    <script>
+        // Text-to-Speech function for English
+        function speakEnglish() {
+            const utterance = new SpeechSynthesisUtterance('Basically I don\'t have an English name, Shicallybay Shicallybay Shicallybaybayhong');
+            utterance.lang = 'en-US';
+            utterance.rate = 1;
+            utterance.pitch = 1;
+            speechSynthesis.speak(utterance);
+        }
+
+        // Text-to-Speech function for Korean
+        function speakKorean() {
+            const utterance = new SpeechSynthesisUtterance('기본적으로 나는 영문 이름이 없어요, 시칼리베이 시칼리베이 시칼리베이베이홍');
+            utterance.lang = 'ko-KR';
+            utterance.rate = 1;
+            utterance.pitch = 1;
+            speechSynthesis.speak(utterance);
+        }
+    </script>
+
+    <span class="btn">
+        <a href="front_page.html">Index</a>
+    </span>
+</body>
+
+</html>
